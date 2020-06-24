@@ -1,4 +1,6 @@
-Since all blocks are now versioned together (see [github actions](https://github.com/WPMedia/fusion-news-theme-blocks/actions)), if there's a version of blocks that is broken, they all will need to be updated. 
+Since all blocks are now versioned together (see [github actions](https://github.com/WPMedia/fusion-news-theme-blocks/actions)), if there's a version of blocks that is broken, they all will need to be updated.
+
+**NOTE:** Not all reverts will be the same, different issues can and will demand different solutions. Consult repo maintainers with any question and be sure to clarify any uncertainties when they come up.
 
 1. Find which versions or tags (like `latest`, `canary`) is broken. Then find when that wasn't happening. For example ...
 
