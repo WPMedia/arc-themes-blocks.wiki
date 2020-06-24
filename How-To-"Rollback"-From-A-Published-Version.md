@@ -18,7 +18,7 @@ $ npm view @wpmedia/share-bar-block@stable versions
 ]
 ```
 
-2. Then, when you identified the version working (or at least not breaking the undesired way), you can get back to that commit before the version changed. Here's basic [instructions](https://stackoverflow.com/a/28932585) for resetting to a commit. You should still have your new code in your `staging` branch to work on in the future. (See note below `Alternative For Reverting` for alternate way that reverts rather than reset.)
+2. Then, when you identified the version working (or at least not breaking the undesired way), you can get back to that commit before the version changed. Here's basic [instructions](https://stackoverflow.com/a/28932585) for resetting to a commit. You should still have your new code in your `staging` branch to work on in the future. (See note below `Alternative For Reverting*` for alternate way that reverts rather than reset.)
 
 ```
 git reset --hard <commit id right before merge>
@@ -66,7 +66,7 @@ npm view @wpmedia/share-bar-block@stable version
 
 
 
-## Alternative For Forward Reverting 
+## Alternative For Forward Reverting*
 
 If it's a really small change, it'd likely be easier to [revert](https://schacon.github.io/git/git-revert.html) moving forward. 
 
