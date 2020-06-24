@@ -1,5 +1,3 @@
-# How To "Rollback" From A Published Version
-
 Since all blocks are now versioned together (see [github actions](https://github.com/WPMedia/fusion-news-theme-blocks/actions)), if there's a version of blocks that is broken, they all will need to be updated. 
 
 1. Find which versions or tags (like `latest`, `canary`) is broken. Then find when that wasn't happening. For example ...
