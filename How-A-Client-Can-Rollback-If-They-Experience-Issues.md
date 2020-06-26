@@ -39,18 +39,13 @@ As you can see, a [dist tag](https://docs.npmjs.com/cli/dist-tag#purpose) `stabl
 
 ## If You Experience issues and want to specify block version 
 
-Please talk with a technical manager to determine a safe previous version of blocks to use. In the case of a production issue or issue with a dist tag, you may want to specify the actual version number (e.g., `5.0.1`) rather than its dist tag alias (e.g., `stable`). If you're a developer and familiar with this process, you can look at history of blocks and dist tags using the command `npm view @wpmedia/share-bar-block@latest versions` to see previous aliases for the dist tag that you may have been using. 
+Please talk with a technical manager to determine a safe previous version of blocks to use and the syntax to use. In the case of a production issue or issue with a dist tag, you may want to specify the actual major (e.g., `~5`) or major and minor (e.g., `~5.2`) version number rather than its dist tag alias (e.g., `stable`). If you're a developer and familiar with this process, you can look at history of blocks and dist tags using the command `npm view @wpmedia/share-bar-block@latest versions` to see previous aliases for the dist tag that you may have been using. 
 
 Thus, you can edit `environment/index.json` if your technical manager describes a version to use accordingly:
 
 ```json
 {
-  "BLOCK_DIST_TAG": "5.1.0"
+  "BLOCK_DIST_TAG": "~5"
 
 }
 ```
-
-
-
-
-
