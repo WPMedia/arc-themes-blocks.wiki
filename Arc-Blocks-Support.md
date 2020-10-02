@@ -19,3 +19,6 @@ If you are using a version other than `@canary`, `@beta`, `@stable` or `@latest`
 
 ### How can I configure the language of a block?
 You can define translated items in the blocks `intl.json` file. [Here is an example](https://github.com/WPMedia/fusion-news-theme-blocks/blob/canary/blocks/byline-block/intl.json) in Swedish and Norwegian for the byline block.
+
+### Is there a way to include an external link in the footer block?
+If you add a `Link` in site service hierarchy, you can configure it to point to an external URL.
