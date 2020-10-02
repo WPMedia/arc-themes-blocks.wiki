@@ -7,3 +7,9 @@ Make sure:
 * Your `FUSION_RELEASE` is up to date or a supported version. Check currently supported versions [here](https://github.com/WPMedia/fusion/blob/gh-pages/production.json).
 * You have waited a couple of minutes until webpack is done watching files. Sometimes webpack takes a couple of minutes until all children are properly loaded.
 * You have a default output type in your repo or you're using the `default-output-block`
+
+### Images are broken or not loading properly
+This is most likely an image resizer issue. Make sure you have a `resizerKey` and `resizerURL` in your `.env`
+
+### Fusion is not installing a specific version for a block
+If you are using a version other than `@canary`, `@beta`, `@stable` or `@latest` (e.g. `@foo` or `@2.2.2`) , Fusion will override your version with either your `BLOCK_DIST_TAG` version or `@stable` as a fallback. The same applies to _engine-theme-sdk_ and _news-theme-css_.
