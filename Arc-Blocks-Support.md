@@ -4,7 +4,7 @@ Wiki dedicated for knows issues and FAQs for Arc Blocks
 
 This issue is most likely related to the editor not being able to find the default output type.
 Make sure:
-* Your `FUSION_RELEASE` is up to date or a supported version. Check currently supported versions [here](https://github.com/WPMedia/fusion/blob/gh-pages/production.json).
+* Your `FUSION_RELEASE` is up to date or a supported version. Check currently supported versions [here](https://github.com/WPMedia/fusion/blob/gh-pages/production.json) or check the **#arc-blocks** channel description to get the most updated themes development version.
 * You have waited a couple of minutes until webpack is done watching files. Sometimes webpack takes a couple of minutes until all children are properly loaded.
 * You have a default output type in your repo or you're using the `default-output-block`
 
@@ -13,3 +13,6 @@ This is most likely an image resizer issue. Make sure you have a `resizerKey` an
 
 ### Fusion is not installing a specific block version
 If you are using a version other than `@canary`, `@beta`, `@stable` or `@latest` (e.g. `@foo` or `@2.2.2`) , Fusion will override your version with either your `BLOCK_DIST_TAG` version or `@stable` as a fallback. The same applies to _engine-theme-sdk_ and _news-theme-css_.
+
+### How do I specify a block or framework version
+To specify a block version for all your blocks to use you can use the environment variable `BLOCK_DIST_TAG`, and to specify a news-theme-css or engine-theme-sdk version for your arc blocks to use you can use the environment variables `CSS_DIST_TAG` and `ENGINE_SDK_DIST_TAG`
