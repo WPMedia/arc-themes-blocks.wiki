@@ -18,7 +18,7 @@ To specify a block version for all your blocks to use you can use the environmen
 If you are using a version other than `@canary`, `@beta`, `@stable` or `@latest` (e.g. `@foo` or `@2.2.2`) , Fusion will override your version with either your `BLOCK_DIST_TAG` version or `@stable` as a fallback. The same applies to _engine-theme-sdk_ and _news-theme-css_.
 
 ### How can I configure the language of a block?
-You can define translated items in the blocks `intl.json` file. [Here is an example](https://github.com/WPMedia/fusion-news-theme-blocks/blob/canary/blocks/byline-block/intl.json) in Swedish and Norwegian for the byline block.
+You can define translated items in the block's `intl.json` file. [Here is an example](https://github.com/WPMedia/fusion-news-theme-blocks/blob/canary/blocks/byline-block/intl.json) in Swedish and Norwegian for the byline block.
 
 ### Is there a way to include an external link in the footer block?
 If you add a `Link` in site service hierarchy, you can configure it to point to an external URL.
