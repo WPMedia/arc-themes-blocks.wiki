@@ -9,7 +9,7 @@ Make sure:
 * You have a default output type in your repo or you're using the `default-output-block`.
 
 ### Images are broken or not loading properly
-This is most likely an image resizer issue. Make sure you have a `resizerKey` and `resizerURL` in your `.env`.
+This is most likely an image resizer issue. Make sure you have a `resizerKey` in your `.env`. The resizer's resizer url is based upon site properties.
 
 ### How do I specify a block or framework version?
 To specify a block version for all your blocks to use you can use the environment variable `BLOCK_DIST_TAG`, and to specify a news-theme-css or engine-theme-sdk version for your arc blocks to use you can use the environment variables `CSS_DIST_TAG` and `ENGINE_SDK_DIST_TAG`.
@@ -26,3 +26,7 @@ If you add a `Link` in site service hierarchy, you can configure it to point to 
 ### How do `package-lock.json` really work for blocks?
 
 In practice, the package-lock does not affect the blocks as they’re currently setup for better and for worse. I’d recommend only affecting the block that you’re working on. Running `npx lerna bootstrap` will change the package-lock for potentially all blocks. If you run `npm i` at the root of your repo, you should get all of the dependencies you need for local development. 
+
+### If you see issue about docker-compose.yml not found and, in the callstack, see something about .npmrc. 
+
+Look to ensure they have .npmrc file in blocks and feature pack repo.
