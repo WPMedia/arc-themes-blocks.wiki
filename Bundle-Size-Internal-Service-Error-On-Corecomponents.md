@@ -52,3 +52,63 @@ fields @timestamp, @message
 | sort @timestamp desc
 | limit 2000
 ```
+
+kind of hard to say lambda stats because it seems to fail before: 
+
+```
+2020-10-16T16:02:16.438-05:00
+REPORT RequestId: 70d1cfd7-b6fd-47cc-95d8-723aaf45dcb8 Duration: 62107.04 ms Billed Duration: 62200 ms Memory Size: 3008 MB Max Memory Used: 1197 MB
+967
+2020-10-16T16:02:16.437-05:00
+2020-10-16T21:02:16.437Z 70d1cfd7-b6fd-47cc-95d8-723aaf45dcb8 ERROR Error: "npm" exited with code: 1 at ChildProcess.proc.on (/var/task/compiler/src/utils/promises.js:19:37) at ChildProcess.emit (events.js:198:13) at ChildProcess.EventEmitter.emit (domain.js:448:20) at maybeClose (internal/child_process.js:982:16) at Process.ChildProcess._handle.onexit (internal/child_process.js:259:5) at Process.onexit (/var/task/compiler/node_modules/async-listener/glue.js:188:31)
+968
+2020-10-16T16:02:16.437-05:00
+2020-10-16T21:02:16.437Z 70d1cfd7-b6fd-47cc-95d8-723aaf45dcb8 ERROR Invoke Error {"errorType":"Error","errorMessage":"\"npm\" exited with code: 1","stack":["Error: \"npm\" exited with code: 1"," at ChildProcess.proc.on (/var/task/compiler/src/utils/promises.js:19:37)"," at ChildProcess.emit (events.js:198:13)"," at ChildProcess.EventEmitter.emit (domain.js:448:20)"," at maybeClose (internal/child_process.js:982:16)"," at Process.ChildProcess._handle.onexit (internal/child_process.js:259:5)"," at Process.onexit (/var/task/compiler/node_modules/async-listener/glue.js:188:31)"]}
+969
+2020-10-16T16:02:12.885-05:00
+npm ERR! fusion-engine@ build:prod: `npm run build-only:prod`
+970
+2020-10-16T16:02:12.885-05:00
+npm ERR! Exit status 1
+971
+2020-10-16T16:02:12.885-05:00
+npm ERR!
+972
+2020-10-16T16:02:12.885-05:00
+npm ERR! Failed at the fusion-engine@ build:prod script.
+973
+2020-10-16T16:02:12.885-05:00
+npm ERR! This is probably not a problem with npm. There is likely additional logging output above.
+974
+2020-10-16T16:02:12.883-05:00
+npm ERR! code ELIFECYCLE
+975
+2020-10-16T16:02:12.883-05:00
+npm ERR! errno 1
+976
+2020-10-16T16:02:12.876-05:00
+npm ERR! fusion-engine@ build-only:prod: `NODE_ENV=production node ./webpack/prod.js`
+977
+2020-10-16T16:02:12.876-05:00
+npm ERR! Exit status 1
+978
+2020-10-16T16:02:12.876-05:00
+npm ERR!
+979
+2020-10-16T16:02:12.876-05:00
+npm ERR! Failed at the fusion-engine@ build-only:prod script.
+980
+2020-10-16T16:02:12.876-05:00
+npm ERR! This is probably not a problem with npm. There is likely additional logging output above.
+981
+2020-10-16T16:02:12.874-05:00
+npm ERR! code ELIFECYCLE
+982
+2020-10-16T16:02:12.874-05:00
+npm ERR! errno 1
+983
+2020-10-16T16:02:12.869-05:00
+at Object.Module._extensions..js (internal/modules/cjs/loader.js:789:10)
+984
+2020-10-16T16:02:12.869-05:00
+at Module.load (internal/modules/cjs/loader.js:653:32)
