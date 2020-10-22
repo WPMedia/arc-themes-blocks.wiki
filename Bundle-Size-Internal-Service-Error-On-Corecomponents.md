@@ -33,3 +33,13 @@ The s3 sizes of the arc-fusion-discrete-us-east-1/environments/corecomponents/de
 - [ ] Document using peerDependencies. When to use, when not to. Can we make further improvements in blocks installer?
 - [ ] Create .npmignore in each block. I tried with  ` find . -0 -type d -exec touch {}/.npmginore \;\n` (got pretty close)
 -> make each block ignore *.test.js and *.test.jsx and any other extraneous deps 
+
+## Related `/tmp` limit info
+
+```
+/tmp directory storage
+
+512 MB
+```
+
+https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html 
