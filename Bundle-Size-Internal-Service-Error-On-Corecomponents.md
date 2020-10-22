@@ -43,3 +43,8 @@ The s3 sizes of the arc-fusion-discrete-us-east-1/environments/corecomponents/de
 ```
 
 https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html 
+
+fields @timestamp, @message
+| filter @message like 'REPORT' or  @message like 'no space'
+| sort @timestamp desc
+| limit 2000
