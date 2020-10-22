@@ -112,3 +112,14 @@ at Object.Module._extensions..js (internal/modules/cjs/loader.js:789:10)
 984
 2020-10-16T16:02:12.869-05:00
 at Module.load (internal/modules/cjs/loader.js:653:32)
+
+```
+
+success logs 
+
+```
+2020-10-19T09:17:24.315-05:00
+REPORT RequestId: f083e1f2-96d3-4f5b-9e13-d52bdd2f8b1d Duration: 143310.51 ms Billed Duration: 143400 ms Memory Size: 3008 MB Max Memory Used: 1256 MB Init Duration: 682.13 ms
+3
+2020-10-19T09:17:23.929-05:00
+2020-10-19T14:17:23.929Z fusion:compiler:upload uploaded: /tmp/tmp.ESjoUX1J2u
