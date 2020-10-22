@@ -48,7 +48,7 @@ Peformance investigation for reports correlated with no space error:
 
 ```
 fields @timestamp, @message
-| filter @message like 'REPORT' or  @message like 'no space'
+| filter @message like 'REPORT' 
 | sort @timestamp desc
 | limit 2000
 ```
