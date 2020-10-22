@@ -123,5 +123,6 @@ REPORT RequestId: f083e1f2-96d3-4f5b-9e13-d52bdd2f8b1d Duration: 143310.51 ms Bi
 3
 2020-10-19T09:17:23.929-05:00
 2020-10-19T14:17:23.929Z fusion:compiler:upload uploaded: /tmp/tmp.ESjoUX1J2u
+```
 
 - I've enabled additional logging functionality in the sandbox environment. Will continue monitoring that
