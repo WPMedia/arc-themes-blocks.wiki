@@ -126,3 +126,8 @@ REPORT RequestId: f083e1f2-96d3-4f5b-9e13-d52bdd2f8b1d Duration: 143310.51 ms Bi
 ```
 
 - I've enabled additional logging functionality in the sandbox environment. Will continue monitoring that
+
+
+# Work Completed 
+
+- See pr for npmignore example contrasting with files in package.json -> files: https://github.com/WPMedia/fusion-news-theme-blocks/pull/520
