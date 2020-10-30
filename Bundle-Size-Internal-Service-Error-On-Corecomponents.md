@@ -136,4 +136,4 @@ REPORT RequestId: f083e1f2-96d3-4f5b-9e13-d52bdd2f8b1d Duration: 143310.51 ms Bi
 # Next 
 
 - 2.6.2 succeeds on deploy without deploy (beta) 
-- 2.6.3, 2.6.4 hit size limit with the same bundle (beta)
+- 2.6.3, 2.6.5-rc.0 hit size limit with the same bundle (beta)
