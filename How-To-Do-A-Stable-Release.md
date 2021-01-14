@@ -10,6 +10,10 @@ This will publish to `latest` tag.
 npx lerna publish --conventional-commits --conventional-graduate
 ```
 
-`--dry-run` to test
+`--no-push` to test
+
+The `lerna.json` file version will iterate
 
 https://github.com/WPMedia/fusion-news-theme-blocks/blob/stable/News%20Theme%20Development.md#for-stable-releases-it-remains-manual-process
+
+See GitHub Action for pushing to latest: https://github.com/WPMedia/fusion-news-theme-blocks/actions?query=workflow%3A%22latest+and+stable+dist-tag+parity%22
