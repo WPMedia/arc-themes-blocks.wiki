@@ -22,3 +22,18 @@ See GitHub Action for pushing to latest: https://github.com/WPMedia/fusion-news-
 
 # News-Theme-CSS
 
+Publishes manually 
+
+npm run build-all
+
+npm version minor
+Publish to the beta dist-tag npm publish --tag beta
+
+npm publish
+
+Add that tag as stable 
+npm dist-tag add @wpmedia/news-theme-css@<version> stable
+
+# Engine Theme SDK
+
+
