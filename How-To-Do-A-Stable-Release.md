@@ -20,7 +20,5 @@ https://github.com/WPMedia/fusion-news-theme-blocks/blob/stable/News%20Theme%20D
 
 See GitHub Action for pushing to latest: https://github.com/WPMedia/fusion-news-theme-blocks/actions?query=workflow%3A%22latest+and+stable+dist-tag+parity%22
 
-`run: lerna exec --no-bail --parallel -- npm dist-tag add \${LERNA_PACKAGE_NAME}@$(jq -r .version lerna.json) stable` 
-
 # News-Theme-CSS
 
