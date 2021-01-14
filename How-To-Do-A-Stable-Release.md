@@ -36,4 +36,5 @@ npm dist-tag add @wpmedia/news-theme-css@<version> stable
 
 # Engine Theme SDK
 
-
+- Merge into the stable branch
+https://github.com/WPMedia/engine-theme-sdk/actions?query=workflow%3A%22Stable+build%22
