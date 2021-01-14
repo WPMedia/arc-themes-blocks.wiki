@@ -1,4 +1,6 @@
-Run 
+1. Re-run github action. It's possible that the publish to Github Packages didn't happen as fast as the github action lol.
+2. Republish locally
+
 
 `npx lerna publish --force-publish` locally. if you have to, make an empty commit to make lerna think it's changed.
 
