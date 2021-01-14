@@ -6,3 +6,10 @@
 
 This may have happened because the conventional graduate did not apply to the package changed. you can verify this by looking at the package's package.json to validate that there's been no change.
 
+examples
+
+of 1: https://github.com/WPMedia/fusion-news-theme-blocks/actions/runs/486015862
+
+after re-running https://github.com/WPMedia/fusion-news-theme-blocks/actions/runs/486015863
+
+of 2: https://github.com/WPMedia/fusion-news-theme-blocks/actions/runs/485944653
