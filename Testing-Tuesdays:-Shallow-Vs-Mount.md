@@ -62,12 +62,24 @@ it('should render a quote when it is provided with the necessary data', () => {
     };
 
     const { default: Quote } = require('./quote');
-    const wrapper = shallow(<Quote element={blockquote} className="my-custom-classname" />);
+
+    // using mount
+    const wrapper = mount(<Quote element={blockquote} className="my-custom-classname" />);
+    expect(wrapper.find('blockquote').length).toBe(1);
     expect(wrapper.find('blockquote.my-custom-classname').length).toBe(1);
+    expect(wrapper.find('blockquote').find('p').length).toBe(2);
+    expect(wrapper.find('blockquote').find('span').length).toBe(1);
   });
 ```
 
+`shallow()`
+```jsx
+    const wrapper = shallow(<Quote element={blockquote} className="my-custom-classname" />);
+    expect(wrapper.find('Primary').length).toBe(2);
+    expect(wrapper.find('blockquote').find('span').length).toBe(1);
 ```
+
+```jsx
   // blocks/article-body-block/chains/article-body/_children/quote.jsx
 import React from 'react';
 
