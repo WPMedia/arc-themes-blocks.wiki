@@ -226,4 +226,6 @@ https://github.com/WPMedia/arc-themes-blocks/blob/canary/blocks/header-nav-chain
 # Resources 
 
 - Kent C Dodds "Why I Never Use Shallow Rendering" https://kentcdodds.com/blog/why-i-never-use-shallow-rendering
+- `shallow()` https://enzymejs.github.io/enzyme/docs/api/shallow.html
+- `mount()` https://enzymejs.github.io/enzyme/docs/api/ReactWrapper/mount.html
 
